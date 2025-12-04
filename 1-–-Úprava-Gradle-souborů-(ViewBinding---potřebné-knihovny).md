@@ -43,17 +43,14 @@ android {
             )
         }
     }
-
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-
     kotlinOptions {
         jvmTarget = "11"
     }
-
-    // Aktivace ViewBindingu pro práci s UI prvky
+    //Přidáno - Aktivace ViewBindingu pro práci s UI prvky
     buildFeatures {
         viewBinding = true
     }
@@ -67,12 +64,10 @@ dependencies {
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.media3.exoplayer)
-
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
-
-    // Přidáno – knihovny pro galerii
+    //Přidáno – knihovny pro galerii
     implementation("androidx.cardview:cardview:1.0.0")
     implementation("androidx.recyclerview:recyclerview:1.3.2")
 }
