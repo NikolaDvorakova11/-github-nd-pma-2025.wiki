@@ -15,8 +15,7 @@ Tento layout obsahuje:
 - tlačítko pro uložení upravené fotografie.
 
 ### **XML kód**
-<details>
-  <summary><strong>📄 Klikni pro zobrazení kódu
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
@@ -242,7 +241,7 @@ Tento layout obsahuje:
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>
 ```
-</strong></summary>
+
 
 # 📌 3.2 Layout galerie - `activity_gallery.xml`
 
