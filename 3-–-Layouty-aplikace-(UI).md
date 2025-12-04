@@ -4,7 +4,7 @@ Každá část obsahuje popis rozvržení a kompletní XML kód, který lze př�
 
 ---
 
-# 📌 4.1 Layout hlavní obrazovky – `activity_main.xml`
+# 📌 3.1 Layout hlavní obrazovky – `activity_main.xml`
 
 Tento layout obsahuje:
 
@@ -243,7 +243,7 @@ Tento layout obsahuje:
 ```
 
 
-# 📌 4.2 Layout galerie - `activity_gallery.xml`
+# 📌 3.2 Layout galerie - `activity_gallery.xml`
 
 Tento layout představuje uživatelské rozhraní galerie, kde se zobrazují všechny uložené a upravené obrázky.  
 Obsahuje:
@@ -322,7 +322,7 @@ Obsahuje:
 </androidx.constraintlayout.widget.ConstraintLayout>
 ```
 
-# 📌 4.3 Layout položky obrázku - `item_image.xml`
+# 📌 3.3 Layout položky obrázku - `item_image.xml`
 
 Tento layout definuje vzhled jedné položky v galerii.  
 Každý obrázek je zobrazen uvnitř **CardView** a obsahuje:
