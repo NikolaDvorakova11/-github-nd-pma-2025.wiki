@@ -1,5 +1,3 @@
-# 1 – Úprava Gradle souborů (ViewBinding + potřebné knihovny)
-
 Tato část popisuje konfiguraci projektu a modulového souboru **build.gradle.kts**, která je nezbytná pro správné fungování aplikace Image Editor.  
 Konfigurace zahrnuje:
 
