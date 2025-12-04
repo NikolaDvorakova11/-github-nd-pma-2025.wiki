@@ -15,7 +15,8 @@ Tento layout obsahuje:
 - tlačítko pro uložení upravené fotografie.
 
 ### **XML kód**
-
+<details>
+  <summary><strong>📄 Klikni pro zobrazení kódu</strong></summary>
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
