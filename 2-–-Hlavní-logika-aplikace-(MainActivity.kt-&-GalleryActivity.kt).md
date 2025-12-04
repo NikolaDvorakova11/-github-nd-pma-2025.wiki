@@ -281,6 +281,7 @@ class MainActivity : AppCompatActivity() {
         editor.apply()
     }
 }
+```
 
 
 
@@ -453,6 +454,6 @@ class ImageAdapter(
 
     override fun getItemCount() = images.size
 }
-
+```
 
 
